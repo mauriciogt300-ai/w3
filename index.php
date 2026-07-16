@@ -69,7 +69,7 @@
         }
       }
     </style>
-    <title>knowera.blog</title>
+    <title>BH knowera.blog</title>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-0LY0HY7L01"></script>
     <script>
